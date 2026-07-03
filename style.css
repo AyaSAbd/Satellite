@@ -369,6 +369,25 @@ body {
     display: none;
   }
 }
+.floating-chat-button {
+  position: fixed;
+  left: 25px;
+  bottom: 25px;
+  z-index: 999;
+  background: #d4af37;
+  color: #060914;
+  padding: 14px 22px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  transition: 0.3s;
+}
+
+.floating-chat-button:hover {
+  background: #ffffff;
+  transform: translateY(-5px);
+}
 
 @media (max-width: 600px) {
   .cards-grid,
